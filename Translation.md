@@ -1,0 +1,1 @@
+Howto help with translation to a new language or switch the interface language
