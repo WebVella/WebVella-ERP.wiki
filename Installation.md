@@ -1,0 +1,1 @@
+How to install the platform, step by step
