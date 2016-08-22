@@ -3,5 +3,5 @@ This will be the place for some initial documentation, guidelines and concept di
 
 1. [Installation](/WebVella/WebVella-ERP/wiki/Installation)
 2. [Translation](/WebVella/WebVella-ERP/wiki/Translation/WebVella/WebVella-ERP/wiki/Translation)
-3. [Plugin development](/WebVella/WebVella-ERP/wiki/Plugin-development-basics)
+3. [Plugin development](/WebVella/WebVella-ERP/wiki/Plugin-development)
 4. [Webhooks](/WebVella/WebVella-ERP/wiki/Webhooks)
