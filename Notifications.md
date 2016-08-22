@@ -1,0 +1,1 @@
+Here will be described the ERP's notifications system
