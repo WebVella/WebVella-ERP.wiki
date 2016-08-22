@@ -49,4 +49,19 @@ When you want to develop a binary library for your plugin you need to perform th
 To do that you just need to copy the newest published version in the plugin binaries folder.
 
 ## Define and maintain database structure needed for the plugin
-## Storing plugin configuration options and database version
+The way this is done is by defining a plugin startup method in your code. This is done by placing the attribute "[PluginStartup]" before a class definition in your plugin library. Example:
+
+```csharp
+[PluginStartup]
+public class Startup
+{
+	public void Start(PluginStartArguments pluginStartArgs)
+	{
+	}
+}
+```
+
+There should be a Start method in this class. Any code in this method will be executed on plugin startup. Have in mind that we have an entity "plugin_data" that is intended to store any vital plugin configuration and initialization data.
+This entity has the following fields that are important for us - name, data. The "name" field should store our plugin name. The "data" field should store stringified json object needed for our plugin. There we define "version" as its property.
+
+As more extensive example you can review the WebVella.ERP.Project library that is distributed with the base code. There you will find example how to store and read the current plugin database version, execute updates on the database or check for other plugins that the current plugin depends on.
