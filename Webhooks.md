@@ -7,9 +7,11 @@ There are two types of hooks - **filters** and **actions**. The main difference 
 
 If you look inside the code you will find blocks starting with comment block like:
  
-`//////////////////////////////////////////////////////////////////////////////////////
- //WEBHOOK FILTER << manage_relation_input_filter >>
- //////////////////////////////////////////////////////////////////////////////////////`
+```csharp
+//////////////////////////////////////////////////////////////////////////////////////
+//WEBHOOK FILTER << manage_relation_input_filter >>
+//////////////////////////////////////////////////////////////////////////////////////
+```
 
 This is where your hook code will be executed. As you can see, we are inserting hooks in 4 places during the method execution cycle.
 
@@ -22,10 +24,12 @@ This is where your hook code will be executed. As you can see, we are inserting 
 To hook to a specific web api method execution stage, that supports webhooks, you will need the webhook name you want to use and the entity you want this hook to target. The targeted entity name is always needed for speed purposes and cannot be omitted at this stage.
 To define a hook in your code, you need to put an attribute before a method of yours, in example:
 
-`[WebHook("create_record_success_action", "wv_task")]
+```csharp
+[WebHook("create_record_success_action", "wv_task")]
 public void TaskCreateRecordAction(dynamic data)
 {
-}`
+}
+```
 
 This attribute will execute the method that follows, when a "task" record is successfully created by the [Web Api Controller](/WebVella/WebVella-ERP/blob/master/WebVella.ERP.Web/Controllers/ApiController.cs) -> CreateEntityRecord method
 
@@ -44,7 +48,9 @@ Only webhook filters are expected to produce result, which should be again a dyn
 ## Webhook execution priority
 You can specifically define a webhook priority, you can provide it as a integer parameter during the webhook definitions, as:
 
-`[WebHook("create_record_success_action", "wv_task",99)]`
+```csharp
+[WebHook("create_record_success_action", "wv_task",99)]
+```
 
 The Hook with highest priority will be executed first, then the second highest and so on.
 
