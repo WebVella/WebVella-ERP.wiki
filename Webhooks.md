@@ -1,4 +1,4 @@
-# General description
+## General description
 Webhooks are pre-developed places in the WebVella ERP code execution where you can hook your own piece of code to be executed, thus implementing specific business logic of yours. These webhooks are available only for the ERP's web api implemented by the [Web Api Controller](/WebVella/WebVella-ERP/blob/master/WebVella.ERP.Web/Controllers/ApiController.cs)
 
 There are two types of hooks - **filters** and **actions**. The main difference between them is that the filters are expected to return a predetermined object back, so the ERP code or another plugin hook can process it too. The webhook actions are not expected to return any result.
