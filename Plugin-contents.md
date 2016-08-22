@@ -7,7 +7,7 @@ The typical contents of a plugin are:
 /lib
 /providers
 /templates
-manifest.json
+manifest.json <-- mandatory
 your-angular-controller.module.js
 your-angular-controller-view.view.html
 ```
