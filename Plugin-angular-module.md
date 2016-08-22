@@ -85,4 +85,24 @@ If you follow the default layout, the view template html could be as:
 ```
 
 ## Extend the current angular application by adding a new state
+You can extend one of the system modules (webvellaAreas, webvellaDesktop, webvellaCore or webvellaAdmin) with additional state or controller. As the views and lists are in the webvellaAreas this is probably the module you will need to extend. To do that you will need:
+
+1.You need to create a "module-name.module.js" and "module-name.view.html" files in your root plugin folder (WebVella.ERP.Web -> wwwroot -> your-plugin-folder). To define the module js you can use a template like:
+
+```javascript
+(function () {
+	'use strict';
+	angular
+    .module('webvellaAreas')
+	.controller('BugDetailsCommentListController', BugDetailsCommentListController);
+
+	BugDetailsCommentListController.$inject = ['$log', '$http', 'wvAppConstants', '$timeout', 'ngToast', '$filter', 'webvellaCoreService', '$uibModal','$rootScope'];
+	function BugDetailsCommentListController($log, $http, wvAppConstants, $timeout, ngToast, $filter, webvellaCoreService, $uibModal,$rootScope) {
+
+		var pluginCtrl = this;
+		//Your code here
+	};
+
+})();
+```
 ## Overriding an existing angular state
