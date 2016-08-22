@@ -2,7 +2,7 @@ To define your own angular module or application state from your plugin, you wil
 ## Add your own angular module
 The way to create and add an angular module for WebVella ERP, is no different than creating a simple angular module. Here are the specific steps of doing that:
 
-1. You need to create a "module-name.module.js" and "module-name.view.html" files in your root plugin folder (WebVella.ERP.Web -> wwwroot -> your-plugin-folder). To define the module js you can use a template like:
+1.You need to create a "module-name.module.js" and "module-name.view.html" files in your root plugin folder (WebVella.ERP.Web -> wwwroot -> your-plugin-folder). To define the module js you can use a template like:
 
 ```javascript
 (function () {
@@ -56,7 +56,7 @@ If you follow the default layout, the view template html could be as:
 </div>
 ```
 
-2. Load the JS file from within your plugin's **manifest.json** file by adding its relative path to the "module.js" string array property. Example:
+2.Load the JS file from within your plugin's **manifest.json** file by adding its relative path to the "module.js" string array property. Example:
 ```javascript
 {
 ...
@@ -71,7 +71,7 @@ If you follow the default layout, the view template html could be as:
 }
 ```
 
-3. Inject your module in the angular application. You can do this by adding the defined by you module name in the relevant "module.wvApp_injects" string array of the **manifest.json** file. Example
+3.Inject your module in the angular application. You can do this by adding the defined by you module name in the relevant "module.wvApp_injects" string array of the **manifest.json** file. Example
 
 ```javascript
 {
