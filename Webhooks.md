@@ -16,4 +16,6 @@ This is where your hook code will be executed. As you can see, we are inserting 
 3. **Pre-save stage webhook filter** -> here you can hook and alter the submitted object or execute your own database changes, before the API performs the database save command. This code will be executed inside a database transaction, so if any database changes are performed in this filter, they will be applied rollbacked, if the database save is unsuccessful.
 4. **Post-save webhook action** -> here you can hook and execute your own code after the methods database command is successfully executed. This code will be executed outside a database transaction, so if any database changes are performed in this action, they will be applied no matter the method's execution outcome.
 
+## Webhook properties
 
+### Webhook name
