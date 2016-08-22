@@ -56,21 +56,21 @@ All contents of this file should be in a JSON format. An example manifest.json i
 }
 ```
 The properties of this JSON objects are:
-### name
+#### name
 This is the unique name for your plugin. By design, it should always start with your company name or a string that differs you from others. If there are two plugins in the system with the same name, the system may produce unexpected results.
-### url
+#### url
 The plugins webpage.
-### description
+#### description
 A few words about the plugin.
-### version
+#### version
 What is the current plugin's version included in this distribution. Have in mind that this version may differ from the database version of the plugin defined on plugin initialization. The database version is defined in the plugin_data entity and is not presented to the user. The manifest file version is presented to the user.
-### company
+#### company
 The company behind the plugin.
-### company_url
+#### company_url
 The website of the company.
-### plugin_page_url
+#### plugin_page_url
 Where the end user can get some more info about the plugin or/and where the plugin manual is.
-### author
+#### author
 Comma separated list of the people developing the plugin
 ## Assets folder
 This folder is used for distributing images and video files, you may need in your plugin. Example: avatar.png
