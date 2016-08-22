@@ -1,3 +1,5 @@
+The plugin is installed currently by pasting the plugin distribution folder in the system's wwwroot -> plugins folder. There on system startup, it will be checked for a manifest.json file and loaded accordingly.
+
 The typical contents of a plugin are:
 
 ```
