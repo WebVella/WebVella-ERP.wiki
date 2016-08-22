@@ -56,7 +56,7 @@ If you follow the default layout, the view template html could be as:
 </div>
 ```
 
-2. Load the JS file from within your plugin's manifest.json file by adding its relative path to the "module.js" string array property. Example:
+2. Load the JS file from within your plugin's **manifest.json** file by adding its relative path to the "module.js" string array property. Example:
 ```javascript
 {
 ...
@@ -71,7 +71,7 @@ If you follow the default layout, the view template html could be as:
 }
 ```
 
-3. Inject your module in the angular application. You can do this by adding the defined by you module name in the relevant "module.wvApp_injects" string array. Example
+3. Inject your module in the angular application. You can do this by adding the defined by you module name in the relevant "module.wvApp_injects" string array of the **manifest.json** file. Example
 
 ```javascript
 {
