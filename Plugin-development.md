@@ -8,6 +8,6 @@ With the plugins you can do the following:
 
 To be able to do all that you will need to look into the plugin infrastructure, which includes:
 
-1. Plugin distribution pack, requirements and contents
+1. [Plugin distribution pack, requirements and contents](/WebVella/WebVella-ERP/wiki/Plugin-contents)
 2. Plugin angular module development
 3. Plugin csharp library development and distribution
