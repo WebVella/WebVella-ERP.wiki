@@ -87,6 +87,7 @@ Object that has two properties - js and css. It represents urls to external CSS 
 
 * css - in the page meta before your own plugin's css files.
 * js - in the page body, before angular application definition and before your own plugin's js files.
+
 #### module
 Object that has three properties - js, css and wvApp_injects. They will be inserted in the Page render as follows:
 
