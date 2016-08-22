@@ -21,7 +21,7 @@ The way to create and add an angular module for WebVella ERP, is no different th
 			abstract: false,
 			url: '/plugins/webvella-projects/sample-state-name',
 			views: {
-				"rootView": {
+				"contentView": {
 					controller: 'WebVellaProjectsBaseController',
 					templateUrl: '/plugins/webvella-projects/base.view.html',
 					controllerAs: 'baseCtrl'
@@ -43,6 +43,17 @@ The way to create and add an angular module for WebVella ERP, is no different th
 		var baseCtrl = this;
 	}
 })();
+```
+
+If you follow the default layout, the view template html could be as:
+```html
+<div id="wrapper">
+    <div id="sidebar" class="hidden-xs" ui-view="sidebarView"  ng-cloak></div>
+    <div id="content">
+        <div id="page-topnav" ui-view="topnavView"  ng-cloak></div>
+        <div id="page-content" ui-view="contentView"  ng-cloak></div>
+    </div>
+</div>
 ```
 
 ## Extend the current angular application by adding a new state
