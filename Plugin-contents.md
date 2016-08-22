@@ -83,10 +83,16 @@ The thumbnail url which will be loaded as graphical representation of the plugin
 #### load_priority
 Can define the order in which the plugin's "PluginStartup" will be executed, if there is some need for that. The default we use is 15. In this way one plugin startup methods can be executed before another plugin ones.
 #### libraries
-Object that has to properties - js and css. It represents urls to external CSS or JS libraries your plugin can be using. They will be inserted in the Page render as follows:
+Object that has two properties - js and css. It represents urls to external CSS or JS libraries your plugin can be using. They will be inserted in the Page render as follows:
 
 * css - in the page meta before your own plugin's css files.
 * js - in the page body, before angular application definition and before your own plugin's js files.
+#### module
+Object that has three properties - js, css and wvApp_injects. They will be inserted in the Page render as follows:
+
+* css - in the page meta after the plugin's external libraries css files.
+* js - in the page body, after angular application definition and external libraries js files.
+* wvApp_injects - list of angular modules that need to be injected during the application definition, after the core system ones are defined.
 
 ## Assets folder
 This folder is used for distributing images and video files, you may need in your plugin. Example: avatar.png
