@@ -5,3 +5,4 @@ This will be the place for some initial documentation, guidelines and concept di
 2. [Translation](/WebVella/WebVella-ERP/wiki/Translation/WebVella/WebVella-ERP/wiki/Translation)
 3. [Plugin development](/WebVella/WebVella-ERP/wiki/Plugin-development)
 4. [Webhooks](/WebVella/WebVella-ERP/wiki/Webhooks)
+5. [Notifications](/WebVella/WebVella-ERP/wiki/Notifications)
