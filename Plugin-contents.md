@@ -69,9 +69,25 @@ The company behind the plugin.
 #### company_url
 The website of the company.
 #### plugin_page_url
-Where the end user can get some more info about the plugin or/and where the plugin manual is.
+In most cases a local page for the system, where the end user can get some more info about the plugin or/and where the plugin manual is. In most cases distributed and maintained as the plugin distribution pack.
 #### author
 Comma separated list of the people developing the plugin
+#### repository
+URL where the latest plugin version pack can be found. Will be used for plugin updates in the future
+#### license
+The license under which the plugin is distributed. All WebVella ERP plugins are distributed under "Apache License 2.0"
+#### settings_url
+The url of the plugin settings page, where the user can configure the current plugin's installation. In most cases distributed and maintained as the plugin distribution pack.
+#### icon_url
+The thumbnail url which will be loaded as graphical representation of the plugin in some pages.
+#### load_priority
+Can define the order in which the plugin's "PluginStartup" will be executed, if there is some need for that. The default we use is 15. In this way one plugin startup methods can be executed before another plugin ones.
+#### libraries
+Object that has to properties - js and css. It represents urls to external CSS or JS libraries your plugin can be using. They will be inserted in the Page render as follows:
+
+* css - in the page meta before your own plugin's css files.
+* js - in the page body, before angular application definition and before your own plugin's js files.
+
 ## Assets folder
 This folder is used for distributing images and video files, you may need in your plugin. Example: avatar.png
 ## Binaries folder
