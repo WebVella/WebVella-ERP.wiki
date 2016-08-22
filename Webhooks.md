@@ -1,5 +1,18 @@
+# General description
 Webhooks are pre-developed places in the WebVella ERP code execution where you can hook your own piece of code to be executed, thus implementing specific business logic of yours. These webhooks are available only for the ERP's web api implemented by the [Web Api Controller](/WebVella/WebVella-ERP/blob/master/WebVella.ERP.Web/Controllers/ApiController.cs)
-If you look inside the code you will find blocks starting with comment block like 
+There are two types of hooks - filters and actions. The main difference between them is that the filters are expected to return a predetermined object back, so the ERP code or another plugin hook can process it too. The webhook actions are not expected to return any result.
+
+If you look inside the code you will find blocks starting with comment block like:
+ 
 `//////////////////////////////////////////////////////////////////////////////////////
  //WEBHOOK FILTER << manage_relation_input_filter >>
  //////////////////////////////////////////////////////////////////////////////////////`
+
+This is where your hook code will be executed. As you can see, we are inserting hooks in 4 places during the method execution cycle.
+
+1. Pre-validation stage filter -> here you can hook and alter the submitted object to the method, before it is validated by the system. This code will be executed outside a database transaction, so if any database changes are performed in this filter, they will be applied no matter the method's execution outcome.
+2. Post-validation stage filter -> here you can hook and alter the submitted object, after it is validated by the system. This code will be executed outside a database transaction, so if any database changes are performed in this filter, they will be applied no matter the method's execution outcome.
+3. Pre-save stage filter -> here you can hook and alter the submitted object or execute your own database changes, before the API performs the database save command. This code will be executed inside a database transaction, so if any database changes are performed in this filter, they will be applied rollbacked, if the database save is unsuccessful.
+4. Post-save stage action -> here you can hook and execute your own code after the methods database command is successfully executed. This code will be executed outside a database transaction, so if any database changes are performed in this action, they will be applied no matter the method's execution outcome.
+
+
